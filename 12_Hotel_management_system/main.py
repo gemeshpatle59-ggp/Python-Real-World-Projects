@@ -34,6 +34,7 @@ def save_data(filename, data):
 # INITIAL DATABASE
 # ==========================================
 
+
 def initialize_database():
 
     users = load_data("users.json")
