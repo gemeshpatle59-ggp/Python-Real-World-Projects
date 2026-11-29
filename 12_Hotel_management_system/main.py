@@ -13,6 +13,7 @@ DB_FOLDER = "database"
 if not os.path.exists(DB_FOLDER):
     os.makedirs(DB_FOLDER)
 
+
 def load_data(filename):
     path = os.path.join(DB_FOLDER, filename)
 
