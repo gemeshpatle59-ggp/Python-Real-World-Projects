@@ -8,6 +8,7 @@ from datetime import datetime, date
 # HOTEL ROOM BOOKING SYSTEM
 # ==========================================
 
+
 DB_FOLDER = "database"
 
 if not os.path.exists(DB_FOLDER):
