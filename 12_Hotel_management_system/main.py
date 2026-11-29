@@ -9,7 +9,6 @@ from datetime import datetime, date
 # ==========================================
 
 
-
 DB_FOLDER = "database"
 
 if not os.path.exists(DB_FOLDER):
