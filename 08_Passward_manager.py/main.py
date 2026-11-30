@@ -12,6 +12,7 @@ if not os.path.exists("secret.key"):
     with open("secret.key", "wb") as file:
         file.write(key)
 
+
 master_passward = "demo_password"
 
 password_manager = []
