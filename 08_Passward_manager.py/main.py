@@ -16,6 +16,7 @@ master_passward = "demo_password"
 
 password_manager = []
 
+
 def load_key():
     with open("secret.key","rb") as file:
         return file.read()
