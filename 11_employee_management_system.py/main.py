@@ -285,6 +285,7 @@ class EmployeeManagement:
             print(department, ":", count)
 
     # Main Menu
+    
     def run(self):
 
         while True:
