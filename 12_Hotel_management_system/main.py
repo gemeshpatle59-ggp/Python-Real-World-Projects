@@ -8,11 +8,11 @@ from datetime import datetime, date
 # HOTEL ROOM BOOKING SYSTEM
 # ==========================================
 
+
 DB_FOLDER = "database"
 
 if not os.path.exists(DB_FOLDER):
     os.makedirs(DB_FOLDER)
-
 
 def load_data(filename):
     path = os.path.join(DB_FOLDER, filename)
@@ -24,7 +24,6 @@ def load_data(filename):
     with open(path, "r") as f:
         return json.load(f)
 
-
 def save_data(filename, data):
     path = os.path.join(DB_FOLDER, filename)
 
@@ -35,6 +34,7 @@ def save_data(filename, data):
 # ==========================================
 # INITIAL DATABASE
 # ==========================================
+
 
 def initialize_database():
 

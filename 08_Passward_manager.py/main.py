@@ -6,7 +6,6 @@ import os
 from secrets import choice
 from cryptography.fernet import Fernet
 
-
 if not os.path.exists("secret.key"):
     key = Fernet.generate_key()
 
