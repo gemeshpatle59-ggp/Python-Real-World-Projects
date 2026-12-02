@@ -626,6 +626,7 @@ def make_payment(user):
 
 def payment_history(user):
 
+
     payments = load_data("payments.json")
 
     records = [
