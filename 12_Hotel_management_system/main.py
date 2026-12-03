@@ -962,6 +962,14 @@ def main():
             print("Invalid Choice!")
 
 
+def call(self):
+
+    if os.path.exists("bookings.json" , "r") as file:
+
+        if view_rooms:
+
+
+
 if __name__ == "__main__":
 
     main()
