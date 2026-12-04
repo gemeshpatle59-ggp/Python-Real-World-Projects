@@ -18,6 +18,7 @@ if not os.path.exists(DB_FOLDER):
 def load_data(filename):
     path = os.path.join(DB_FOLDER, filename)
 
+
     if not os.path.exists(path):
         with open(path, "w") as f:
             json.dump([], f)
