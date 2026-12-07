@@ -1,6 +1,5 @@
 # TO_DO LIST .......
 
-
 import json
 import os
 
