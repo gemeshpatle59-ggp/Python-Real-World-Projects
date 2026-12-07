@@ -8,6 +8,7 @@ To_do = {
     "Hit GYM" : False
 }
 
+
 def load_data():
     global To_do
 
