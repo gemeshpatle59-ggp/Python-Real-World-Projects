@@ -1,6 +1,7 @@
 import os
 import json
 
+
 class Inventory:
     def __init__(self):
         if os.path.exists("inventory.json"):
