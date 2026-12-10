@@ -6,6 +6,7 @@ contact_book = {
     "gemesh" : 9175142374
 }
 
+
 def load_data():
     global contact_book
     if os.path.exists("contact_book.json"):
