@@ -14,7 +14,6 @@ def load_data():
     if os.path.exists("To_do.json"):
         with open("To_do.json", "r") as file:
             To_do = json.load(file)
-
     else:
         save_data()
 
