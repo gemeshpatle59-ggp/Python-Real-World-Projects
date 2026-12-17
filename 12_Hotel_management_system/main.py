@@ -32,7 +32,6 @@ def save_data(filename, data):
     with open(path, "w") as f:
         json.dump(data, f, indent=4)
 
-
 # ==========================================
 # INITIAL DATABASE
 # ==========================================
