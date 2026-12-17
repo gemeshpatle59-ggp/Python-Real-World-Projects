@@ -1,5 +1,6 @@
 #  Hotel Room Booking System Check room availability and make bookings.
 
+
 import json
 import os
 from datetime import datetime, date
